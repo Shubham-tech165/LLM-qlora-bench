@@ -1,0 +1,8 @@
+{
+  "run_name": "dry_run_oracle",
+  "num_examples": 150,
+  "non_empty_rate": 1.0,
+  "exact_match_rate": 1.0,
+  "latency_p50_s": 0.0,
+  "latency_p95_s": 0.0
+}
