@@ -7,9 +7,9 @@
       "request": "launch",
       "program": "${workspaceFolder}\\scripts\\prepare_data.py",
       "args": [
-        "--dataset", "argilla/synthetic-extractive-qa",
-        "--max-rows", "200",
-        "--eval-size", "30"
+        "--dataset", "Mudasir692/text-to-sql",
+        "--max-rows", "1000",
+        "--eval-size", "150"
       ],
       "console": "integratedTerminal",
       "justMyCode": true
