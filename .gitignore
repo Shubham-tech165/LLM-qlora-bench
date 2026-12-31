@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.gguf
+*.safetensors
+*.bin
+data/*.jsonl
+!data/sample_*.jsonl
